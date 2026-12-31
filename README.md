@@ -2,7 +2,7 @@
 
 Cinematic single-page portfolio. React 19 + TypeScript + Vite, Tailwind 4 through
 `@tailwindcss/vite`, and animation components from [React Bits](https://reactbits.dev)
-installed as source (LightRays, SplitText, BlurText, RotatingText, SpotlightCard,
+installed as source (LightRays, SplitText, BlurText, SpotlightCard,
 AnimatedContent, ScrollReveal, CountUp).
 
 Free components only, no paid services, no API keys at runtime.

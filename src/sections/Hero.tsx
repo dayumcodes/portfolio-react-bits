@@ -1,7 +1,6 @@
 import LightRays from '../components/LightRays/LightRays';
 import SplitText from '../components/SplitText/SplitText';
 import BlurText from '../components/BlurText/BlurText';
-import RotatingText from '../components/RotatingText/RotatingText';
 
 export default function Hero() {
   return (
@@ -73,26 +72,11 @@ export default function Hero() {
           </span>
         </h1>
 
-        <div className="mt-8 flex items-center gap-x-3 font-mono text-[11px] uppercase tracking-[0.18em] text-bone/35">
+        <div className="mt-8 flex items-center gap-x-3 font-mono text-[11px] uppercase tracking-[0.18em]">
           <span className="h-px w-8 shrink-0 bg-ember/40" />
-          <RotatingText
-            texts={[
-              'LLM features in production',
-              'RAG and tool calling',
-              'React · Node · Python',
-              'agent workflows',
-              'shipping with AI in the loop',
-            ]}
-            rotationInterval={2800}
-            staggerDuration={0.015}
-            splitBy="characters"
-            mainClassName="text-ember/90"
-            elementLevelClassName="tracking-[0.16em]"
-            initial={{ y: '100%', opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            exit={{ y: '-110%', opacity: 0 }}
-            transition={{ type: 'spring', damping: 24, stiffness: 240 }}
-          />
+          <span className="text-ember/90">
+            LLM features in production · RAG and tool calling · React · Node · Python
+          </span>
         </div>
 
         <div className="mt-10 max-w-2xl">
