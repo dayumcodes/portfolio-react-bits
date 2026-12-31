@@ -73,10 +73,9 @@ export default function Hero() {
           </span>
         </h1>
 
-        <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 font-mono text-[11px] uppercase tracking-[0.18em] text-bone/35">
-          <span>Now</span>
-          <span className="inline-flex h-[1.35em] items-center overflow-hidden">
-            <RotatingText
+        <div className="mt-8 flex items-center gap-x-3 font-mono text-[11px] uppercase tracking-[0.18em] text-bone/35">
+          <span className="h-px w-8 shrink-0 bg-ember/40" />
+          <RotatingText
             texts={[
               'LLM features in production',
               'RAG and tool calling',
@@ -93,8 +92,7 @@ export default function Hero() {
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: '-110%', opacity: 0 }}
             transition={{ type: 'spring', damping: 24, stiffness: 240 }}
-            />
-          </span>
+          />
         </div>
 
         <div className="mt-10 max-w-2xl">
